@@ -1,0 +1,91 @@
+# ==========================
+# Python
+# ==========================
+
+__pycache__/
+*.py[cod]
+*$py.class
+
+# ==========================
+# Entornos virtuales
+# ==========================
+
+myvenv/
+
+# ==========================
+# IDEs
+# ==========================
+
+.vscode/
+.idea/
+
+# ==========================
+# Pytest
+# ==========================
+
+.pytest_cache/
+
+# ==========================
+# Coverage
+# ==========================
+
+.coverage
+htmlcov/
+.coverage.*
+
+# ==========================
+# Jupyter
+# ==========================
+
+.ipynb_checkpoints/
+
+# ==========================
+# Archivos temporales
+# ==========================
+
+*.log
+*.tmp
+*.bak
+*.swp
+.DS_Store
+Thumbs.db
+
+# ==========================
+# Resultados generados
+# ==========================
+
+results/raw/*
+results/processed/*
+results/tables/*
+results/figures/*
+results/statistics/*
+
+# Mantener la estructura de carpetas
+!results/raw/.gitkeep
+!results/processed/.gitkeep
+!results/tables/.gitkeep
+!results/figures/.gitkeep
+!results/statistics/.gitkeep
+
+# ==========================
+# Compilación LaTeX
+# ==========================
+
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.fdb_latexmk
+*.fls
+*.lof
+*.log
+*.lot
+*.out
+*.run.xml
+*.synctex.gz
+*.toc
+*.nav
+*.snm
+
+
+
